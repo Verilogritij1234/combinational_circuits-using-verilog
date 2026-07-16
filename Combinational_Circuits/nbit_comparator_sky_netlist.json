@@ -1,0 +1,539 @@
+{
+  "creator": "Yosys 0.61+56 (git sha1 a6fc69552, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+  "modules": {
+    "nbit_comparator": {
+      "attributes": {
+        "dynports": "00000000000000000000000000000001",
+        "top": "00000000000000000000000000000001",
+        "src": "nbit_comparator.v:1.1-23.10"
+      },
+      "parameter_default_values": {
+        "CMP_WIDTH": "00000000000000000000000000000100"
+      },
+      "ports": {
+        "greater": {
+          "direction": "output",
+          "bits": [ 2 ]
+        },
+        "equal": {
+          "direction": "output",
+          "bits": [ 3 ]
+        },
+        "smaller": {
+          "direction": "output",
+          "bits": [ 4 ]
+        },
+        "a": {
+          "direction": "input",
+          "bits": [ 5, 6, 7, 8 ]
+        },
+        "b": {
+          "direction": "input",
+          "bits": [ 9, 10, 11, 12 ]
+        }
+      },
+      "cells": {
+        "$abc$195$auto$blifparse.cc:397:parse_blif$196": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__clkinv_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 6 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$197": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__clkinv_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 9 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$198": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand2b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 8 ],
+            "B": [ 12 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$199": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand2b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 12 ],
+            "B": [ 8 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$200": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__xnor2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 11 ],
+            "B": [ 7 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$201": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand3_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 16 ],
+            "C": [ 17 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$202": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__o22ai_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "B1": [ 5 ],
+            "B2": [ 14 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$203": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__a211oi_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "B1": [ 18 ],
+            "C1": [ 19 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$204": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand3b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 11 ],
+            "B": [ 7 ],
+            "C": [ 15 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$205": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__o311ai_0",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "A3": [ 18 ],
+            "B1": [ 21 ],
+            "C1": [ 16 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$206": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nor2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 22 ],
+            "Y": [ 4 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$207": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__lpflow_isobufsrc_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 5 ],
+            "SLEEP": [ 9 ],
+            "X": [ 23 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$208": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__lpflow_isobufsrc_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 20 ],
+            "SLEEP": [ 23 ],
+            "X": [ 3 ]
+          }
+        },
+        "$abc$195$auto$blifparse.cc:397:parse_blif$209": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__mux2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A0": [ 22 ],
+            "A1": [ 23 ],
+            "S": [ 20 ],
+            "X": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "$abc$176$new_n12": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n13": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n14": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n15": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n16": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n17": {
+          "hide_name": 1,
+          "bits": [ 29 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n18": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n19": {
+          "hide_name": 1,
+          "bits": [ 31 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n20": {
+          "hide_name": 1,
+          "bits": [ 32 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n21": {
+          "hide_name": 1,
+          "bits": [ 33 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n22": {
+          "hide_name": 1,
+          "bits": [ 34 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n23": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n24": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n26": {
+          "hide_name": 1,
+          "bits": [ 37 ],
+          "attributes": {
+          }
+        },
+        "$abc$176$new_n27": {
+          "hide_name": 1,
+          "bits": [ 38 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$a[0]": {
+          "hide_name": 1,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "nbit_comparator.v:2.24-2.25"
+          }
+        },
+        "$abc$195$a[1]": {
+          "hide_name": 1,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "nbit_comparator.v:2.24-2.25"
+          }
+        },
+        "$abc$195$a[2]": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "nbit_comparator.v:2.24-2.25"
+          }
+        },
+        "$abc$195$a[3]": {
+          "hide_name": 1,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "nbit_comparator.v:2.24-2.25"
+          }
+        },
+        "$abc$195$b[0]": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "nbit_comparator.v:3.24-3.25"
+          }
+        },
+        "$abc$195$b[1]": {
+          "hide_name": 1,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "nbit_comparator.v:3.24-3.25"
+          }
+        },
+        "$abc$195$b[2]": {
+          "hide_name": 1,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "nbit_comparator.v:3.24-3.25"
+          }
+        },
+        "$abc$195$b[3]": {
+          "hide_name": 1,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "nbit_comparator.v:3.24-3.25"
+          }
+        },
+        "$abc$195$equal": {
+          "hide_name": 1,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "nbit_comparator.v:5.12-5.17"
+          }
+        },
+        "$abc$195$greater": {
+          "hide_name": 1,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "nbit_comparator.v:4.12-4.19"
+          }
+        },
+        "$abc$195$new_n12": {
+          "hide_name": 1,
+          "bits": [ 13 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n13": {
+          "hide_name": 1,
+          "bits": [ 14 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n14": {
+          "hide_name": 1,
+          "bits": [ 15 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n15": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n16": {
+          "hide_name": 1,
+          "bits": [ 17 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n17": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n18": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n19": {
+          "hide_name": 1,
+          "bits": [ 20 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n20": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n21": {
+          "hide_name": 1,
+          "bits": [ 22 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$new_n23": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+          }
+        },
+        "$abc$195$smaller": {
+          "hide_name": 1,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "nbit_comparator.v:6.12-6.19"
+          }
+        },
+        "a": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8 ],
+          "attributes": {
+            "src": "nbit_comparator.v:2.24-2.25"
+          }
+        },
+        "b": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11, 12 ],
+          "attributes": {
+            "src": "nbit_comparator.v:3.24-3.25"
+          }
+        },
+        "compare$func$nbit_comparator.v:21$1.a": {
+          "hide_name": 0,
+          "bits": [ "x", "x", "x", "x" ],
+          "attributes": {
+            "nosync": "00000000000000000000000000000001",
+            "src": "nbit_comparator.v:8.47-8.48"
+          }
+        },
+        "compare$func$nbit_comparator.v:21$1.b": {
+          "hide_name": 0,
+          "bits": [ "x", "x", "x", "x" ],
+          "attributes": {
+            "nosync": "00000000000000000000000000000001",
+            "src": "nbit_comparator.v:8.72-8.73"
+          }
+        },
+        "compare$func$nbit_comparator.v:21$1.equal_local": {
+          "hide_name": 0,
+          "bits": [ "x" ],
+          "attributes": {
+            "nosync": "00000000000000000000000000000001",
+            "src": "nbit_comparator.v:10.5-10.16"
+          }
+        },
+        "compare$func$nbit_comparator.v:21$1.greater_local": {
+          "hide_name": 0,
+          "bits": [ "x" ],
+          "attributes": {
+            "nosync": "00000000000000000000000000000001",
+            "src": "nbit_comparator.v:9.5-9.18"
+          }
+        },
+        "compare$func$nbit_comparator.v:21$1.smaller_local": {
+          "hide_name": 0,
+          "bits": [ "x" ],
+          "attributes": {
+            "nosync": "00000000000000000000000000000001",
+            "src": "nbit_comparator.v:11.5-11.18"
+          }
+        },
+        "equal": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "nbit_comparator.v:5.12-5.17"
+          }
+        },
+        "greater": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "nbit_comparator.v:4.12-4.19"
+          }
+        },
+        "smaller": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "nbit_comparator.v:6.12-6.19"
+          }
+        }
+      }
+    }
+  }
+}

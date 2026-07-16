@@ -1,0 +1,495 @@
+{
+  "creator": "Yosys 0.61+56 (git sha1 a6fc69552, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+  "modules": {
+    "magnitude_comparator": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "comparator.v:1.1-10.10"
+      },
+      "ports": {
+        "A_gt_B": {
+          "direction": "output",
+          "bits": [ 2 ]
+        },
+        "A_lt_B": {
+          "direction": "output",
+          "bits": [ 3 ]
+        },
+        "A_eq_B": {
+          "direction": "output",
+          "bits": [ 4 ]
+        },
+        "A": {
+          "direction": "input",
+          "bits": [ 5, 6, 7, 8 ]
+        },
+        "B": {
+          "direction": "input",
+          "bits": [ 9, 10, 11, 12 ]
+        }
+      },
+      "cells": {
+        "$abc$187$auto$blifparse.cc:397:parse_blif$188": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__clkinv_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 6 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$189": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__clkinv_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 9 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$190": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand2b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 8 ],
+            "B": [ 12 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$191": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand2b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 12 ],
+            "B": [ 8 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$192": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__xnor2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 11 ],
+            "B": [ 7 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$193": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand3_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 16 ],
+            "C": [ 17 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$194": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__o22ai_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "B1": [ 5 ],
+            "B2": [ 14 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$195": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__a211oi_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "B1": [ 18 ],
+            "C1": [ 19 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$196": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nand3b_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A_N": [ 11 ],
+            "B": [ 7 ],
+            "C": [ 15 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$197": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__o311ai_0",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A1": [ 10 ],
+            "A2": [ 13 ],
+            "A3": [ 18 ],
+            "B1": [ 21 ],
+            "C1": [ 16 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$198": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__nor2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 22 ],
+            "Y": [ 3 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$199": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__lpflow_isobufsrc_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 5 ],
+            "SLEEP": [ 9 ],
+            "X": [ 23 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$200": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__lpflow_isobufsrc_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A": [ 20 ],
+            "SLEEP": [ 23 ],
+            "X": [ 4 ]
+          }
+        },
+        "$abc$187$auto$blifparse.cc:397:parse_blif$201": {
+          "hide_name": 1,
+          "type": "sky130_fd_sc_hd__mux2_1",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "connections": {
+            "A0": [ 22 ],
+            "A1": [ 23 ],
+            "S": [ 20 ],
+            "X": [ 2 ]
+          }
+        }
+      },
+      "netnames": {
+        "$abc$168$new_n12": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n13": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n14": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n15": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n16": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n17": {
+          "hide_name": 1,
+          "bits": [ 29 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n18": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n19": {
+          "hide_name": 1,
+          "bits": [ 31 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n20": {
+          "hide_name": 1,
+          "bits": [ 32 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n21": {
+          "hide_name": 1,
+          "bits": [ 33 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n22": {
+          "hide_name": 1,
+          "bits": [ 34 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n23": {
+          "hide_name": 1,
+          "bits": [ 35 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n24": {
+          "hide_name": 1,
+          "bits": [ 36 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n26": {
+          "hide_name": 1,
+          "bits": [ 37 ],
+          "attributes": {
+          }
+        },
+        "$abc$168$new_n27": {
+          "hide_name": 1,
+          "bits": [ 38 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$A[0]": {
+          "hide_name": 1,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "comparator.v:2.13-2.14"
+          }
+        },
+        "$abc$187$A[1]": {
+          "hide_name": 1,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "comparator.v:2.13-2.14"
+          }
+        },
+        "$abc$187$A[2]": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "comparator.v:2.13-2.14"
+          }
+        },
+        "$abc$187$A[3]": {
+          "hide_name": 1,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "comparator.v:2.13-2.14"
+          }
+        },
+        "$abc$187$A_eq_B": {
+          "hide_name": 1,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "comparator.v:4.24-4.30"
+          }
+        },
+        "$abc$187$A_gt_B": {
+          "hide_name": 1,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "comparator.v:4.9-4.15"
+          }
+        },
+        "$abc$187$A_lt_B": {
+          "hide_name": 1,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "comparator.v:4.16-4.22"
+          }
+        },
+        "$abc$187$B[0]": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "comparator.v:2.15-2.16"
+          }
+        },
+        "$abc$187$B[1]": {
+          "hide_name": 1,
+          "bits": [ 10 ],
+          "attributes": {
+            "src": "comparator.v:2.15-2.16"
+          }
+        },
+        "$abc$187$B[2]": {
+          "hide_name": 1,
+          "bits": [ 11 ],
+          "attributes": {
+            "src": "comparator.v:2.15-2.16"
+          }
+        },
+        "$abc$187$B[3]": {
+          "hide_name": 1,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "comparator.v:2.15-2.16"
+          }
+        },
+        "$abc$187$new_n12": {
+          "hide_name": 1,
+          "bits": [ 13 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n13": {
+          "hide_name": 1,
+          "bits": [ 14 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n14": {
+          "hide_name": 1,
+          "bits": [ 15 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n15": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n16": {
+          "hide_name": 1,
+          "bits": [ 17 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n17": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n18": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n19": {
+          "hide_name": 1,
+          "bits": [ 20 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n20": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n21": {
+          "hide_name": 1,
+          "bits": [ 22 ],
+          "attributes": {
+          }
+        },
+        "$abc$187$new_n23": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+          }
+        },
+        "A": {
+          "hide_name": 0,
+          "bits": [ 5, 6, 7, 8 ],
+          "attributes": {
+            "src": "comparator.v:2.13-2.14"
+          }
+        },
+        "A_eq_B": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "comparator.v:4.24-4.30"
+          }
+        },
+        "A_gt_B": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "comparator.v:4.9-4.15"
+          }
+        },
+        "A_lt_B": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "comparator.v:4.16-4.22"
+          }
+        },
+        "B": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11, 12 ],
+          "attributes": {
+            "src": "comparator.v:2.15-2.16"
+          }
+        }
+      }
+    }
+  }
+}

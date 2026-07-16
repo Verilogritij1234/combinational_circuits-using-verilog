@@ -1,0 +1,121 @@
+#! /mingw64/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\msys64\mingw64\lib\ivl\system.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\msys64\mingw64\lib\ivl\va_math.vpi";
+S_000002bd4597f6d0 .scope module, "stimulus" "stimulus" 2 2;
+ .timescale 0 0;
+P_000002bd4597ce10 .param/l "CMP_WIDTH" 0 2 3, +C4<00000000000000000000000000000100>;
+v000002bd459d6760_0 .var "a", 3 0;
+v000002bd459d6800_0 .var "b", 3 0;
+v000002bd459d68a0_0 .net "equal", 0 0, v000002bd459d5c70_0;  1 drivers
+v000002bd459d6c60_0 .net "greater", 0 0, v000002bd459d5d10_0;  1 drivers
+v000002bd459d6bc0_0 .net "smaller", 0 0, v000002bd459d5e00_0;  1 drivers
+S_000002bd45977700 .scope module, "uut" "nbit_comparator" 2 8, 3 1 0, S_000002bd4597f6d0;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 1 "greater";
+    .port_info 1 /OUTPUT 1 "equal";
+    .port_info 2 /OUTPUT 1 "smaller";
+    .port_info 3 /INPUT 4 "a";
+    .port_info 4 /INPUT 4 "b";
+P_000002bd4597cb50 .param/l "CMP_WIDTH" 0 3 1, +C4<00000000000000000000000000000100>;
+v000002bd45981240_0 .net "a", 3 0, v000002bd459d6760_0;  1 drivers
+v000002bd459812e0_0 .net "b", 3 0, v000002bd459d6800_0;  1 drivers
+v000002bd459d5c70_0 .var "equal", 0 0;
+v000002bd459d5d10_0 .var "greater", 0 0;
+v000002bd459d5e00_0 .var "smaller", 0 0;
+E_000002bd4597d150 .event anyedge, v000002bd45981240_0, v000002bd459812e0_0;
+S_000002bd45977890 .scope function.vec4.s3, "compare" "compare" 3 7, 3 7 0, S_000002bd45977700;
+ .timescale 0 0;
+v000002bd45977a20_0 .var "a", 3 0;
+v000002bd45977ac0_0 .var "b", 3 0;
+; Variable compare is vec4 return value of scope S_000002bd45977890
+v000002bd4597f900_0 .var "equal_local", 0 0;
+v000002bd45981100_0 .var "greater_local", 0 0;
+v000002bd459811a0_0 .var "smaller_local", 0 0;
+TD_stimulus.uut.compare ;
+    %load/vec4 v000002bd45977ac0_0;
+    %load/vec4 v000002bd45977a20_0;
+    %cmp/u;
+    %flag_get/vec4 5;
+    %store/vec4 v000002bd45981100_0, 0, 1;
+    %load/vec4 v000002bd45977a20_0;
+    %load/vec4 v000002bd45977ac0_0;
+    %cmp/e;
+    %flag_get/vec4 4;
+    %store/vec4 v000002bd4597f900_0, 0, 1;
+    %load/vec4 v000002bd45977a20_0;
+    %load/vec4 v000002bd45977ac0_0;
+    %cmp/u;
+    %flag_get/vec4 5;
+    %store/vec4 v000002bd459811a0_0, 0, 1;
+    %load/vec4 v000002bd45981100_0;
+    %load/vec4 v000002bd4597f900_0;
+    %concat/vec4; draw_concat_vec4
+    %load/vec4 v000002bd459811a0_0;
+    %concat/vec4; draw_concat_vec4
+    %ret/vec4 0, 0, 3;  Assign to compare (store_vec4_to_lval)
+    %end;
+    .scope S_000002bd45977700;
+T_1 ;
+    %wait E_000002bd4597d150;
+    %load/vec4 v000002bd45981240_0;
+    %load/vec4 v000002bd459812e0_0;
+    %store/vec4 v000002bd45977ac0_0, 0, 4;
+    %store/vec4 v000002bd45977a20_0, 0, 4;
+    %callf/vec4 TD_stimulus.uut.compare, S_000002bd45977890;
+    %split/vec4 1;
+    %store/vec4 v000002bd459d5e00_0, 0, 1;
+    %split/vec4 1;
+    %store/vec4 v000002bd459d5c70_0, 0, 1;
+    %store/vec4 v000002bd459d5d10_0, 0, 1;
+    %jmp T_1;
+    .thread T_1, $push;
+    .scope S_000002bd4597f6d0;
+T_2 ;
+    %vpi_call 2 11 "$dumpfile", "dump_nbit_comparator.vcd" {0 0 0};
+    %vpi_call 2 12 "$dumpvars", 32'sb00000000000000000000000000000000, S_000002bd4597f6d0 {0 0 0};
+    %vpi_call 2 14 "$monitor", $time, "greater = %b, equal = %b, smaller = %b ,  a= %b,   b =%b", v000002bd459d6c60_0, v000002bd459d68a0_0, v000002bd459d6bc0_0, v000002bd459d6760_0, v000002bd459d6800_0 {0 0 0};
+    %pushi/vec4 10, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 9, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 14, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 15, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 0, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 0, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 8, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 12, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 6, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 14, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 14, 0, 4;
+    %store/vec4 v000002bd459d6760_0, 0, 4;
+    %pushi/vec4 14, 0, 4;
+    %store/vec4 v000002bd459d6800_0, 0, 4;
+    %delay 10, 0;
+    %vpi_call 2 21 "$finish" {0 0 0};
+    %end;
+    .thread T_2;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "nbit_comparator_tb.v";
+    "nbit_comparator.v";
